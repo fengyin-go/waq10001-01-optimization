@@ -34,7 +34,7 @@ export const MODULES: ModuleMeta[] = [
     fields: ["入场时刻", "勘探队员", "对应站台", "登记编号", "负责人", "生效版本", "附注"],
     statuses: ["草稿", "待确认", "已确认", "已撤回"],
     actions: ["确认记录", "提交确认", "撤回记录"],
-    hold: {"source": "station", "match_field": "对应站台", "action": "确认记录", "source_status": "已确认", "message": "对应站台尚未确认，无法登记入场"},
+    hold: {"source": "station", "match_field": "对应站台", "action": "确认记录", "source_status": "已撤回", "message": "对应站台已撤回，无法登记入场"},
     actionTargets: {"确认记录": "已确认", "提交确认": "待确认", "撤回记录": "已撤回"},
     metrics: ["入场记录总数", "待确认入场记录", "已确认入场记录"],
   },
